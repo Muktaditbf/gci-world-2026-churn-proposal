@@ -1,0 +1,133 @@
+{
+ "n": 100000,
+ "n_features": 145,
+ "base": 0.4956,
+ "arpu": 58.68,
+ "cv_auc": 0.6938,
+ "cv_sd": 0.0034,
+ "lr_auc": 0.6258,
+ "acc": 0.6382,
+ "brier": 0.221,
+ "lift": [
+  {
+   "pct": 5,
+   "n": 5000,
+   "churn": 0.842,
+   "lift": 1.7,
+   "captured": 0.085,
+   "rev": 219919
+  },
+  {
+   "pct": 10,
+   "n": 10000,
+   "churn": 0.79,
+   "lift": 1.59,
+   "captured": 0.159,
+   "rev": 509738
+  },
+  {
+   "pct": 20,
+   "n": 20000,
+   "churn": 0.728,
+   "lift": 1.47,
+   "captured": 0.294,
+   "rev": 1093069
+  },
+  {
+   "pct": 30,
+   "n": 30000,
+   "churn": 0.69,
+   "lift": 1.39,
+   "captured": 0.417,
+   "rev": 1668157
+  },
+  {
+   "pct": 50,
+   "n": 50000,
+   "churn": 0.634,
+   "lift": 1.28,
+   "captured": 0.639,
+   "rev": 2828652
+  },
+  {
+   "pct": 100,
+   "n": 100000,
+   "churn": 0.496,
+   "lift": 1.0,
+   "captured": 1.0,
+   "rev": 5868241
+  }
+ ],
+ "tiers": {
+  "Low": {
+   "n": 26900,
+   "rate": 0.28,
+   "rev": 61.19
+  },
+  "Watch": {
+   "n": 47343,
+   "rate": 0.505,
+   "rev": 59.01
+  },
+  "High": {
+   "n": 20783,
+   "rate": 0.671,
+   "rev": 58.22
+  },
+  "Critical": {
+   "n": 4974,
+   "rate": 0.842,
+   "rev": 43.91
+  }
+ },
+ "top_features": [
+  [
+   "Handset age",
+   0.0757
+  ],
+  [
+   "Tenure",
+   0.0316
+  ],
+  [
+   "Handset web capability",
+   0.0303
+  ],
+  [
+   "Usage vs own average",
+   0.0257
+  ],
+  [
+   "Refurbished handset",
+   0.0183
+  ],
+  [
+   "Handset price",
+   0.0179
+  ],
+  [
+   "Lines per household",
+   0.0169
+  ],
+  [
+   "Device value vs age",
+   0.0165
+  ],
+  [
+   "Overage dependence",
+   0.0164
+  ],
+  [
+   "Length of residence (missing)",
+   0.0157
+  ],
+  [
+   "Fixed share of bill",
+   0.0149
+  ],
+  [
+   "Change in minutes used",
+   0.0134
+  ]
+ ]
+}

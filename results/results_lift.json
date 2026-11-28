@@ -1,0 +1,58 @@
+[
+ {
+  "top": "5%",
+  "n": 1500,
+  "churn_rate": 0.852,
+  "lift": 1.72,
+  "captured": 0.086,
+  "rev_at_risk": 65733.0
+ },
+ {
+  "top": "10%",
+  "n": 3000,
+  "churn_rate": 0.794,
+  "lift": 1.6,
+  "captured": 0.16,
+  "rev_at_risk": 149600.0
+ },
+ {
+  "top": "15%",
+  "n": 4500,
+  "churn_rate": 0.764,
+  "lift": 1.54,
+  "captured": 0.231,
+  "rev_at_risk": 239542.0
+ },
+ {
+  "top": "20%",
+  "n": 6000,
+  "churn_rate": 0.738,
+  "lift": 1.49,
+  "captured": 0.298,
+  "rev_at_risk": 329750.0
+ },
+ {
+  "top": "30%",
+  "n": 9000,
+  "churn_rate": 0.693,
+  "lift": 1.4,
+  "captured": 0.419,
+  "rev_at_risk": 505155.0
+ },
+ {
+  "top": "40%",
+  "n": 12000,
+  "churn_rate": 0.663,
+  "lift": 1.34,
+  "captured": 0.535,
+  "rev_at_risk": 676700.0
+ },
+ {
+  "top": "50%",
+  "n": 15000,
+  "churn_rate": 0.633,
+  "lift": 1.28,
+  "captured": 0.639,
+  "rev_at_risk": 849829.0
+ }
+]

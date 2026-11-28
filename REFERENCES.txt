@@ -1,0 +1,44 @@
+GCI World 2026 Final Assignment — List of References
+Muktadi
+
+[1] CTIA. "2025 Annual Survey Highlights." September 2025.
+    https://www.ctia.org/news/2025-annual-survey-highlights
+    Used for: 579M US wireless connections (1.7 per person), $224.9B annual wireless service revenue, 259M 5G devices.
+
+[2] AT&T Inc. "Fourth-Quarter and Full-Year 2025 Results." January 2026.
+    https://investors.att.com/
+    Used for: postpaid phone churn 0.98%/month, prepaid churn 2.89%, postpaid phone ARPU $56.57.
+
+[3] Verizon Communications. "4Q 2025 Financial and Operating Statistics." January 2026.
+    https://www.verizon.com/about/investors/
+    Used for: retail postpaid phone churn 0.95%/month, retail postpaid churn 1.21%, prepaid churn 3.73%, prepaid ARPU $32.90.
+
+[4] T-Mobile US. "Q4 2025 Results." February 2026.
+    https://investor.t-mobile.com/
+    Used for: postpaid phone churn 1.02%/month, prepaid churn 2.76%.
+
+[5] Recon Analytics (R. Entner). "Promises Versus Prices: Five Carriers, One Question." May 2026.
+    https://www.reconanalytics.com/promises-versus-prices-five-carriers-one-question/
+    Used for: postpaid churn rose 17–23 basis points across AT&T, Verizon and T-Mobile between Q1 2024 and Q4 2025.
+
+[6] Gallo, A. "The Value of Keeping the Right Customers." Harvard Business Review, October 2014.
+    https://hbr.org/2014/10/the-value-of-keeping-the-right-customers
+    Used for: acquiring a customer costs 5–25x more than retaining one; a 5% retention improvement raises profit 25–95%.
+
+[7] Chen, T. and Guestrin, C. "XGBoost: A Scalable Tree Boosting System." Proceedings of KDD 2016.
+    https://arxiv.org/abs/1603.02754
+    Used for: the gradient-boosted tree implementation and its regularisation parameters.
+
+[8] Verbeke, W., Dejaeger, K., Martens, D., Hur, J. and Baesens, B. "New insights into churn prediction in the telecommunication sector: A profit driven data mining approach." European Journal of Operational Research 218(1), 2012.
+    https://doi.org/10.1016/j.ejor.2011.09.031
+    Used for: profit-driven evaluation of churn models; ranking customers by expected value rather than probability alone.
+
+[9] Ascarza, E. "Retention Futility: Targeting High-Risk Customers Might Be Ineffective." Journal of Marketing Research 55(1), 2018.
+    https://doi.org/10.1509/jmr.16.0163
+    Used for: evidence that high-risk targeting can be ineffective without accounting for customer value and responsiveness.
+
+[10] Provost, F. and Fawcett, T. "Data Science for Business." O'Reilly Media, 2013.
+    https://www.oreilly.com/library/view/data-science-for/9781449374273/
+    Used for: lift curves, cumulative gains analysis and expected-value evaluation of classifiers.
+
+Note on generative AI: AI assistance was used for drafting, code review and slide layout. The analysis, model, figures and conclusions were produced and verified by the author from the Company A dataset.
